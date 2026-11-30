@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homework AI Pitch Deck</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #171936;
+    color: #25264a;
+}
+
+.slide {
+    display: none;
+    width: 90%;
+    max-width: 1000px;
+    min-height: 550px;
+    margin: 40px auto;
+    padding: 50px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px #0005;
+}
+
+.slide.active {
+    display: block;
+}
+
+h1 {
+    color: #7063e9;
+    font-size: 48px;
+}
+
+h2 {
+    color: #7063e9;
+    border-bottom: 3px solid #8b7cf6;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #5146b8;
+}
+
+p, li {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.card {
+    background: #f0efff;
+    padding: 18px;
+    border-radius: 12px;
+    margin: 12px 0;
+}
+
+.highlight {
+    color: #7063e9;
+    font-weight: bold;
+}
+
+button {
+    background: #7063e9;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    background: #5146b8;
+}
+
+.controls {
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+.number {
+    color: white;
+    font-size: 16px;
+}
+
+.mockup {
+    background: #f0efff;
+    border: 2px solid #7063e9;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.flow {
+    background: #e6e4ff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px;
+}
+
+@media(max-width:600px) {
+    .slide {
+        padding: 25px;
+        width: 95%;
+    }
+    h1 {
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SLIDE 1 -->
+<section class="slide active">
+    <center>
+        <h1>📚 Homework AI</h1>
+        <h2>AI ผู้ช่วยทำความเข้าใจการบ้าน</h2>
+
+        <p>
+            "เข้าใจการบ้านง่ายขึ้น<br>
+            เรียนรู้ได้ด้วยตัวเอง"
+        </p>
+
+        <div class="card">
+            <h3>AI Startup Pitch Challenge</h3>
+            <p>ชื่อสมาชิก: ................................</p>
+            <p>CEO: ................................</p>
+            <p>Tech Lead: ................................</p>
+            <p>Marketing: ................................</p>
+        </div>
+    </center>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide">
+    <h2>02. Problem (ปัญหา)</h2>
+
+    <h3>ปัญหาที่นักเรียนพบเจอ</h3>
+
+    <div class="card">
+        <p>📌 นักเรียนหลายคนไม่เข้าใจโจทย์การบ้าน</p>
+        <p>📌 ไม่รู้ว่าจะเริ่มต้นทำการบ้านอย่างไร</p>
+        <p>📌 ใช้เวลาค้นหาคำตอบจากหลายเว็บไซต์</p>
+        <p>📌 บางครั้งจำคำตอบได้แต่ไม่เข้าใจวิธีคิด</p>
+    </div>
+
+    <h3>ใครได้รับผลกระทบ?</h3>
+    <p>
+        นักเรียนระดับประถมศึกษาและมัธยมศึกษา
+        ที่ต้องการความช่วยเหลือในการทำความเข้าใจบทเรียน
+    </p>
+
+    <p class="highlight">
+        ปัญหาสำคัญคือ นักเรียนต้องการคำอธิบาย
+        ไม่ใช่เพียงแค่คำตอบ
+    </p>
+
+    <small>หมายเหตุ: เป็นตัวอย่างปัญหาจากสถานการณ์ทั่วไป ไม่ใช่สถิติสำรวจระดับประเทศ</small>
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide">
+    <h2>03. Solution & AI Role</h2>
+
+    <h3>Homework AI คืออะไร?</h3>
+
+    <p>
+        แอปพลิเคชันที่ใช้ AI ช่วยอธิบายการบ้าน
+        โดยนักเรียนสามารถถ่ายรูปโจทย์หรือพิมพ์คำถาม
+        เพื่อให้ AI ช่วยอธิบายวิธีทำทีละขั้นตอน
+    </p>
+
+    <div class="card">
+        <h3>ความสามารถของ AI</h3>
+        <p>🧠 NLP : เข้าใจคำถามและภาษาของผู้ใช้</p>
+        <p>📷 Computer Vision / OCR : อ่านโจทย์จากภาพ</p>
+        <p>✨ Generative AI : สร้างคำอธิบายและตัวอย่างเพิ่มเติม</p>
+    </div>
+
+    <div class="mockup">
+        <h3>ตัวอย่างการใช้งาน</h3>
+        <p>นักเรียน: ช่วยอธิบาย 2x + 4 = 10</p>
+        <p>AI: ลบ 4 ทั้งสองข้าง</p>
+        <p>2x = 10 - 4</p>
+        <p>2x = 6</p>
+        <p>หารด้วย 2</p>
+        <h3>คำตอบคือ x = 3 🎉</h3>
+    </div>
+</section>
+
+<!-- SLIDE 4 -->
+<section class="slide">
+    <h2>04. Target Market</h2>
+
+    <h3>กลุ่มเป้าหมายหลัก</h3>
+
+    <div class="card">
+        <h3>🎒 1. นักเรียนมัธยมศึกษา</h3>
+        <p>ผู้ที่มีการบ้านหลายวิชาและต้องเตรียมตัวสอบ</p>
+    </div>
+
+    <div class="card">
+        <h3>📖 2. นักเรียนประถมศึกษา</h3>
+        <p>ผู้ที่ต้องการคำอธิบายบทเรียนแบบเข้าใจง่าย</p>
+    </div>
+
+    <div class="card">
+        <h3>👩‍🏫 3. ครูและผู้ปกครอง</h3>
+        <p>ผู้ที่ต้องการเครื่องมือช่วยส่งเสริมการเรียนรู้</p>
+    </div>
+
+    <p class="highlight">
+        เป้าหมายของเราคือ ทำให้ทุกคนสามารถเรียนรู้
+        ได้ทุกที่และทุกเวลา
+    </p>
+</section>
+
+<!-- SLIDE 5 -->
+<section class="slide">
+    <h2>05. Business Model</h2>
+
+    <h3>รูปแบบรายได้ของ Homework AI</h3>
+
+    <div class="card">
+        <h3>🆓 Free Plan</h3>
+        <p>ให้ใช้งานฟรีในระดับพื้นฐาน เช่น ถามคำถามและขอคำอธิบาย</p>
+    </div>
+
+    <div class="card">
+        <h3>⭐ Premium Plan</h3>
+        <p>สมัครสมาชิกเพื่อใช้งานเพิ่มเติม เช่น สรุปบทเรียนและสร้างแบบฝึกหัด</p>
+    </div>
+
+    <div class="card">
+        <h3>🏫 School Plan</h3>
+        <p>ให้โรงเรียนสมัครใช้งานสำหรับนักเรียนภายในโรงเรียน</p>
+    </div>
+
+    <h3>ความคุ้มค่า</h3>
+    <p>
+        ช่วยประหยัดเวลาในการค้นหาคำตอบ
+        และส่งเสริมให้นักเรียนเข้าใจบทเรียนด้วยตนเอง
+    </p>
+</section>
+
+<!-- SLIDE 6 -->
+<section class="slide">
+    <h2>06. AI Ethics & Risks</h2>
+
+    <h3>ความเสี่ยงในการใช้ AI</h3>
+
+    <div class="card">
+        <p>⚠️ AI อาจให้คำตอบผิดพลาด</p>
+        <p>⚠️ นักเรียนอาจพึ่งพา AI มากเกินไป</p>
+        <p>⚠️ ข้อมูลส่วนตัวอาจรั่วไหล</p>
+        <p>⚠️ AI อาจอธิบายเนื้อหาไม่เหมาะกับระดับผู้เรียน</p>
+    </div>
+
+    <h3>แนวทางป้องกัน</h3>
+
+    <div class="card">
+        <p>✅ ตรวจสอบคำตอบกับหนังสือหรือคุณครู</p>
+        <p>✅ เน้นอธิบายวิธีคิด ไม่ใช่ให้เฉลยอย่างเดียว</p>
+        <p>✅ ไม่เก็บข้อมูลส่วนตัวที่ไม่จำเป็น</p>
+        <p>✅ ทดลองตรวจสอบความถูกต้องของ AI อย่างสม่ำเสมอ</p>
+    </div>
+
+    <p class="highlight">
+        AI เป็นผู้ช่วยในการเรียนรู้ ไม่ใช่ผู้ทำการบ้านแทนนักเรียน
+    </p>
+</section>
+
+<!-- SLIDE 7 -->
+<section class="slide">
+    <h2>07. Call to Action / Q&A</h2>
+
+    <center>
+        <h1>🚀 Homework AI</h1>
+
+        <h3>ขั้นตอนการทำงานของระบบ</h3>
+    </center>
+
+    <div class="flow">
+        <h3>📷 INPUT</h3>
+        <p>นักเรียนถ่ายรูปหรือพิมพ์โจทย์การบ้าน</p>
+    </div>
+
+    <center><h2>⬇</h2></center>
+
+    <div class="flow">
+        <h3>🧠 PROCESSING</h3>
+        <p>AI อ่านโจทย์ วิเคราะห์ และประมวลผล</p>
+    </div>
+
+    <center><h2>⬇</h2></center>
+
+    <div class="flow">
+        <h3>💡 OUTPUT</h3>
+        <p>AI แสดงคำอธิบายและวิธีทำทีละขั้นตอน</p>
+    </div>
+
+    <center>
+        <h2>ขอบคุณครับ/ค่ะ</h2>
+        <h3>มีคำถามหรือข้อเสนอแนะไหม?</h3>
+        <p class="highlight">Q & A</p>
+    </center>
+</section>
+
+<!-- BUTTONS -->
+<div class="controls">
+    <button onclick="previousSlide()">❮ ก่อนหน้า</button>
+    <span class="number" id="page">1 / 7</span>
+    <button onclick="nextSlide()">ถัดไป ❯</button>
+</div>
+
+<script>
+let currentSlide = 0;
+
+const slides = document.querySelectorAll(".slide");
+
+function showSlide(index) {
+    slides.forEach(slide => {
+        slide.classList.remove("active");
+    });
+
+    slides[index].classList.add("active");
+
+    document.getElementById("page").innerText =
+        (index + 1) + " / " + slides.length;
+}
+
+function nextSlide() {
+    if (currentSlide < slides.length - 1) {
+        currentSlide++;
+        showSlide(currentSlide);
+    }
+}
+
+function previousSlide() {
+    if (currentSlide > 0) {
+        currentSlide--;
+        showSlide(currentSlide);
+    }
+}
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "ArrowRight") nextSlide();
+    if (event.key === "ArrowLeft") previousSlide();
+});
+
+showSlide(currentSlide);
+</script>
+
+</body>
+</html>
